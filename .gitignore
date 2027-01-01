@@ -1,0 +1,9 @@
+build/
+install/
+log/
+.vscode/
+
+# Local pictures and weights
+src/python_pkg/python_pkg/data/*
+!src/python_pkg/python_pkg/data/README.md
+*.pt
